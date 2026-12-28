@@ -1,10 +1,12 @@
-# Cycle Track privacy policy
+# Anvay Ride & Run privacy policy
 
-Developer: Sunny Patel · Contact: sunny.ptel5497@gmail.com · Effective: 27 December 2026
+Developer: Sunny Patel · Contact: sunny.ptel5497@gmail.com · Effective: 28 December 2026
+
+The app was previously called Cycle Track.
 
 ## In short
 
-Cycle Track has no account, no advertising and no analytics. Your rides stay on your phone unless you choose to send them somewhere.
+Anvay Ride & Run has no account, no advertising and no analytics. Your rides stay on your phone unless you choose to send them somewhere.
 
 ## What the app keeps on your phone
 
